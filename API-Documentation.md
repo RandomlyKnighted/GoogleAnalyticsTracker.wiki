@@ -6,7 +6,9 @@ Name   | Description
 Tracker()      | Initializes a new instance of the Tracker class.
 
 ## Properties
-There are currently no properties for this class.
+Name   | Description
+:------------- | :-------------
+DefaultValues  | Returns the Google Tracking ID and Client ID for the current instance.
 
 ## Methods
 Name   | Description
@@ -20,7 +22,6 @@ GetExceptionTrackingUrl  | Description Coming Soon
 GetUserTimingTrackingUrl  | Description Coming Soon
 GetScreenviewTrackingUrl | Description Coming Soon
 Track  | Description Coming Soon
-
 
 
 
